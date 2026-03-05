@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Maison Elle | Dress Collection</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  background:#f7f2e8;
+  font-family:'Playfair Display',serif;
+  color:#3a2d2d;
+}
+
+header{
+  text-align:center;
+  padding:40px;
+  background:#efe4cf;
+  border-bottom:3px solid #c9a86a;
+}
+
+header h1{
+  font-family:'Cinzel',serif;
+  font-size:45px;
+  letter-spacing:3px;
+}
+
+header p{
+  font-style:italic;
+}
+
+.container{
+  padding:60px 10%;
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.dress{
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 10px 20px rgba(0,0,0,0.15);
+  transition:0.3s;
+}
+
+.dress:hover{
+  transform:translateY(-8px);
+}
+
+.dress img{
+  width:100%;
+  height:320px;
+  object-fit:cover;
+}
+
+.dress-name{
+  padding:15px;
+  text-align:center;
+  font-weight:bold;
+  font-size:18px;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  background:#2d2b29;
+  color:white;
+  margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>The Maison Elle</h1>
+  <p>The Regency Dress Collection</p>
+</header>
+
+<section class="container">
+
+  <div class="gallery">
+
+    <!-- WHOOPY DRESSES -->
+    <div class="dress">
+      <img src="https://images.unsplash.com/photo-1520975922284-9e0ce82759fd">
+      <div class="dress-name">Whoopy Dresses</div>
+    </div>
+
+    <!-- OTHER BRANDS -->
+    <div class="dress">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+      <div class="dress-name">Other Brands</div>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 The Maison Elle
+</footer>
+
+</body>
+</html>
